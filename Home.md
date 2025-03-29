@@ -1,2 +1,2 @@
 #### 本番環境
-https://my-pomodoro-4gkm9095c-t-mines-projects.vercel.app/
+https://my-pomodoro-app-lime.vercel.app/
